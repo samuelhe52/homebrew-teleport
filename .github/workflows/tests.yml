@@ -22,17 +22,17 @@ jobs:
       - name: Tap the checked-out cask
         run: |
           brew tap --custom-remote samuelhe52/teleport "$GITHUB_WORKSPACE"
-          brew trust --cask samuelhe52/teleport/teleport
+          brew trust --cask samuelhe52/teleport/teleport-location
 
       - name: Lint and audit cask
         run: |
-          brew style --cask samuelhe52/teleport/teleport
-          brew audit --strict --new --online --cask samuelhe52/teleport/teleport
+          brew style --cask samuelhe52/teleport/teleport-location
+          brew audit --strict --new --online --cask samuelhe52/teleport/teleport-location
 
       - name: Install and uninstall cask
         run: |
           app_dir="$RUNNER_TEMP/Applications"
-          brew install --cask --appdir="$app_dir" samuelhe52/teleport/teleport
+          brew install --cask --appdir="$app_dir" samuelhe52/teleport/teleport-location
           test -d "$app_dir/Teleport.app"
           codesign --verify --deep --strict "$app_dir/Teleport.app"
-          brew uninstall --cask samuelhe52/teleport/teleport
+          brew uninstall --cask samuelhe52/teleport/teleport-location

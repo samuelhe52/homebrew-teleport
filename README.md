@@ -5,19 +5,18 @@ for simulating iOS device locations.
 
 ```sh
 brew tap samuelhe52/teleport
-brew trust --cask samuelhe52/teleport/teleport
-brew install --cask samuelhe52/teleport/teleport
+brew trust --cask samuelhe52/teleport/teleport-location
+brew install --cask samuelhe52/teleport/teleport-location
 ```
 
 Homebrew requires the explicit trust step before it loads a cask from a custom
-tap. The fully qualified cask name avoids Homebrew's unrelated `teleport-suite`
-cask.
+tap.
 
 For a `Brewfile`:
 
 ```ruby
 tap "samuelhe52/teleport"
-cask "samuelhe52/teleport/teleport"
+cask "samuelhe52/teleport/teleport-location"
 ```
 
 For physical-device simulation, Teleport also requires Xcode, Developer Mode on

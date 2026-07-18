@@ -1,4 +1,4 @@
-cask "teleport" do
+cask "teleport-location" do
   version "0.4.1"
   sha256 "7bb6ad3d1c8b0cb9d120907f0d153f7f0bd29bcfdf6a1c23aaa710bed7c11c42"
 
