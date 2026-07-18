@@ -21,7 +21,7 @@ jobs:
 
       - name: Tap the checked-out cask
         run: |
-          brew tap samuelhe52/teleport "$GITHUB_WORKSPACE"
+          brew tap --custom-remote samuelhe52/teleport "$GITHUB_WORKSPACE"
           brew trust --cask samuelhe52/teleport/teleport
 
       - name: Lint and audit cask
