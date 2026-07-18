@@ -1,18 +1,23 @@
-# Samuelhe52 Teleport
+# Homebrew Cask for Teleport
 
-## How do I install these formulae?
+Install [Teleport](https://github.com/samuelhe52/Teleport), a native macOS app
+for simulating iOS device locations.
 
-`brew install samuelhe52/teleport/<formula>`
+```sh
+brew tap samuelhe52/teleport
+brew trust --cask samuelhe52/teleport/teleport
+brew install --cask teleport
+```
 
-Or `brew tap samuelhe52/teleport` and then `brew install <formula>`.
+Homebrew requires the explicit trust step before it loads a cask from a custom
+tap.
 
-Or, in a `brew bundle` `Brewfile`:
+For a `Brewfile`:
 
 ```ruby
 tap "samuelhe52/teleport"
-brew "<formula>"
+cask "teleport"
 ```
 
-## Documentation
-
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+For physical-device simulation, Teleport also requires Xcode, Developer Mode on
+the iPhone, and `pymobiledevice3 >= 5.0`.
