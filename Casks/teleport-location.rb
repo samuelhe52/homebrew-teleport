@@ -1,6 +1,6 @@
 cask "teleport-location" do
-  version "0.5.0"
-  sha256 "6b40aed711ee50da9885eb637e526dbcda900ed7e174d778ff8572eee809e891"
+  version "0.5.1"
+  sha256 "e2fce2be5dce82b82be6d3f4f908b745843aac84d8ecdd7c68490171052da95e"
 
   url "https://github.com/samuelhe52/Teleport/releases/download/v#{version}/Teleport.#{version}.dmg"
   name "Teleport"
